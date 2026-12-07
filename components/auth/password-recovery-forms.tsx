@@ -9,7 +9,6 @@ const inputClass = "mt-1.5 w-full rounded-lg border border-slate-300 bg-white px
 const buttonClass = "inline-flex w-full items-center justify-center rounded-lg bg-[#14263d] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#203b5b] disabled:cursor-not-allowed disabled:opacity-60";
 
 export function PasswordResetRequestForm() {
-  const supabase = createClient();
   const [email, setEmail] = useState("");
   const [sending, setSending] = useState(false);
 
@@ -17,6 +16,7 @@ export function PasswordResetRequestForm() {
     event.preventDefault();
     setSending(true);
     try {
+      const supabase = createClient();
       const redirectTo = `${window.location.origin}/auth/callback?next=/reset-password`;
       const { error } = await supabase.auth.resetPasswordForEmail(email.trim(), { redirectTo });
       if (error) toast.error(error.message);
@@ -39,7 +39,6 @@ export function PasswordResetRequestForm() {
 }
 
 export function SetNewPasswordForm() {
-  const supabase = createClient();
   const [password, setPassword] = useState("");
   const [confirmation, setConfirmation] = useState("");
   const [saving, setSaving] = useState(false);
@@ -54,6 +53,7 @@ export function SetNewPasswordForm() {
 
     setSaving(true);
     try {
+      const supabase = createClient();
       const { error } = await supabase.auth.updateUser({ password });
       if (error) toast.error(error.message);
       else {
