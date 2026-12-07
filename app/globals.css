@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 20% 97%;
+  --foreground: 222 47% 11%;
+  --primary: 213 51% 22%;
+  --primary-foreground: 210 40% 98%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Dark workspace surfaces, tuned to the supplied ClickUp reference. */
+.workspace-dark main {
+  background: #101010 !important;
+}
+
+.workspace-dark .bg-white {
+  background-color: #19191a !important;
+}
+
+.workspace-dark .bg-slate-50,
+.workspace-dark .bg-slate-100 {
+  background-color: #202022 !important;
+}
+
+.workspace-dark .bg-blue-50 {
+  background-color: #1c2934 !important;
+}
+
+.workspace-dark .border-slate-100,
+.workspace-dark .border-slate-200,
+.workspace-dark .border-slate-300 {
+  border-color: #303033 !important;
+}
+
+.workspace-dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #2b2b2d !important;
+}
+
+.workspace-dark .text-slate-900,
+.workspace-dark .text-slate-800,
+.workspace-dark .text-slate-700 {
+  color: #e7e7e9 !important;
+}
+
+.workspace-dark .text-slate-600 {
+  color: #b4b4b9 !important;
+}
+
+.workspace-dark .text-slate-500 {
+  color: #89898f !important;
+}
+
+.workspace-dark .text-slate-400 {
+  color: #77777e !important;
+}
+
+.workspace-dark .text-navy {
+  color: #f0f1f2 !important;
+}
+
+.workspace-dark .shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.25) !important;
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color) !important;
+}
+
+.workspace-dark input,
+.workspace-dark select,
+.workspace-dark textarea {
+  border-color: #3a3a3e !important;
+  background-color: #202022 !important;
+  color: #eeeeef !important;
+  color-scheme: dark;
+}
+
+.workspace-dark input::placeholder,
+.workspace-dark textarea::placeholder {
+  color: #74747b !important;
+}
+
+.workspace-dark .hover\:bg-slate-50:hover,
+.workspace-dark .hover\:bg-slate-50\/80:hover {
+  background-color: #222224 !important;
+}
+
+.workspace-dark .hover\:bg-slate-100:hover {
+  background-color: #2b2b2e !important;
+}
+
+.workspace-dark .bg-emerald-600 {
+  background-color: #20a879 !important;
+}
+
+.workspace-dark .bg-navy {
+  background-color: #315a75 !important;
+}
+
+.inbox-notice {
+  background: linear-gradient(105deg, #241b15 0%, #17151a 46%, #121b2b 100%);
+}
+
+.workspace-dark input:focus,
+.workspace-dark select:focus,
+.workspace-dark textarea:focus {
+  border-color: #5a7183 !important;
+}
